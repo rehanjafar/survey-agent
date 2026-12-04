@@ -9,6 +9,18 @@ The app now defaults to autonomous Swagbucks in installed Google Chrome. Use **O
 
 For continuous Swagbucks operation and the current unmerged branch, follow the [exact installation and setup guide](docs/swagbucks-setup.md).
 
+## What you can verify locally
+
+**Try local practice** in the dashboard opens the bundled mock form. You can test the review
+screen there without signing in to ChatGPT, connecting phone alerts, or visiting an external
+survey. Start with a fresh local data folder if you want to keep practice settings separate
+from existing sessions.
+
+The practice run and the automated tests use local fixtures. A passing practice run does not
+verify eligibility for rewards, an external provider's permission, or compatibility with live
+survey pages. Do not use automation on third-party surveys without explicit provider permission.
+No paid-survey submission or payout is part of the project's local acceptance checks.
+
 ## 1. Download and launch the latest version
 
 Use the updated **main** branch after the merge. An older downloaded ZIP will not
